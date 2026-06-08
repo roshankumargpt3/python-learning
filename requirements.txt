@@ -1,0 +1,10 @@
+# Python Learning — Required Packages
+# Install all at once: pip install -r requirements.txt
+
+notebook>=7.0.0       # Jupyter Notebook interface
+jupyterlab>=4.0.0     # JupyterLab (modern UI alternative)
+ipykernel>=6.0.0      # Python kernel for Jupyter
+
+# Data & utilities (used in later modules)
+pandas>=2.0.0         # Data manipulation (used in file handling)
+requests>=2.31.0      # HTTP requests (used in modules section)
