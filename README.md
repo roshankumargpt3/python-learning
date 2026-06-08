@@ -9,14 +9,16 @@ Welcome! This folder is your interactive Python learning workspace — fully com
 
 ```
 python-learning/
-├── 01_basics/                  → Variables, Data Types, Operators, I/O
-├── 02_control_flow/            → if/else, for/while loops, break/continue
-├── 03_functions/               → Defining functions, arguments, scope, recursion
+├── 01_basics/                  → Variables, Data Types, Operators, I/O, Built-ins, PEP8, Mutability
+├── 02_control_flow/            → Conditionals, for/while loops, loop control
+├── 03_functions/               → def, Arguments & Returns, Scope & Recursion, Decorators, Generators
 ├── 04_data_structures/         → Lists, Tuples, Dictionaries, Sets
-├── 05_oop/                     → Classes, Objects, Inheritance, Polymorphism
+├── 05_oop/                     → Classes & Objects, Inheritance, Encapsulation & Polymorphism
 ├── 06_file_handling/           → Read/Write files, CSV, JSON
 ├── 07_error_handling/          → try/except, raising exceptions
-└── 08_modules_and_libraries/   → import, stdlib, pip packages
+├── 08_modules_and_libraries/   → import, stdlib, pip & packages
+├── 09_advanced/                → Copy & Memory, Concurrency
+└── 10_industry_libraries/      → Type Hints & Pydantic, FastAPI, HuggingFace
 ```
 
 ---
@@ -40,14 +42,16 @@ python-learning/
 
 | # | Module | Topics |
 |---|--------|--------|
-| 1 | Basics | Variables, data types, operators, print/input |
-| 2 | Control Flow | if/elif/else, for loops, while loops |
-| 3 | Functions | def, parameters, return, scope, recursion |
+| 1 | Basics | Variables, data types, operators, print/input, built-ins, PEP8, mutability |
+| 2 | Control Flow | if/elif/else, for loops, while loops, break/continue |
+| 3 | Functions | def, arguments & returns, scope, recursion, decorators, generators |
 | 4 | Data Structures | list, tuple, dict, set |
 | 5 | OOP | Classes, inheritance, encapsulation, polymorphism |
 | 6 | File Handling | Read/write text, CSV, JSON files |
 | 7 | Error Handling | try/except/finally, custom exceptions |
-| 8 | Modules & Libraries | import, os, math, datetime, pip |
+| 8 | Modules & Libraries | import, os, math, datetime, pip & packages |
+| 9 | Advanced | Copy & memory model, concurrency |
+| 10 | Industry Libraries | Type hints & Pydantic, FastAPI, HuggingFace |
 
 ---
 
